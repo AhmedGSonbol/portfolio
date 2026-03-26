@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Gehad Sonbol - Flutter Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Ahmed Gehad Sonbol, Flutter Developer with expertise in mobile app development, clean architecture, and production-ready applications.">
+    <meta name="keywords" content="Flutter Developer, Mobile Engineer, Dart, Bloc, Cubit, Clean Architecture, Portfolio">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">AGS</div>
+            <ul class="nav-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle">
+                <span class="sun">☀️</span>
+                <span class="moon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-image">
+                        <img src="assets/profile_avatar.jpg" alt="Ahmed Gehad Sonbol" loading="lazy">
+                    </div>
+                    <div class="hero-text">
+                        <h1>Ahmed Gehad Sonbol</h1>
+                        <h2>Flutter Developer | Mobile Engineer</h2>
+                        <p>Flutter Developer with hands-on experience building, optimizing, and deploying production-ready mobile applications. Strong expertise in Flutter, Dart, and state management (Bloc/Cubit), with multiple apps successfully published on Google Play and App Store. Experienced in scalable architectures, real-time features, and high-performance mobile solutions.</p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary">View Projects</a>
+                            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                            <a href="https://github.com/AhmedGSonbol" class="btn btn-ghost" target="_blank">GitHub</a>
+                            <a href="https://www.linkedin.com/in/ahmed-gehad-sonbol" class="btn btn-ghost" target="_blank">LinkedIn</a>
+                            <a href="https://wa.me/201064410263" class="btn btn-ghost" target="_blank">WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <p>As a passionate Flutter Developer, I specialize in creating high-performance, scalable mobile applications that deliver exceptional user experiences. With a strong foundation in Dart and Flutter, I leverage clean architecture principles and state management solutions like Bloc and Cubit to build maintainable and robust codebases.</p>
+                    <p>My experience spans from freelance projects to onsite development at established companies, where I've successfully launched multiple apps on both Google Play and the App Store. I'm particularly adept at integrating real-time features, implementing secure payment systems, and optimizing app performance to achieve industry-leading metrics.</p>
+                    <p>When I'm not coding, I enjoy staying updated with the latest Flutter developments and contributing to the developer community through open-source projects and knowledge sharing.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2>Skills & Technologies</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Core</h3>
+                        <div class="skill-chips">
+                            <span class="chip">Dart</span>
+                            <span class="chip">OOP</span>
+                            <span class="chip">SOLID Principles</span>
+                            <span class="chip">Problem Solving</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>State Management</h3>
+                        <div class="skill-chips">
+                            <span class="chip">Bloc</span>
+                            <span class="chip">Cubit</span>
+                            <span class="chip">Provider</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Architecture</h3>
+                        <div class="skill-chips">
+                            <span class="chip">Clean Architecture</span>
+                            <span class="chip">MVVM</span>
+                            <span class="chip">MVC</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Backend</h3>
+                        <div class="skill-chips">
+                            <span class="chip">Firebase</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Real-time</h3>
+                        <div class="skill-chips">
+                            <span class="chip">Socket.IO</span>
+                            <span class="chip">Pusher</span>
+                            <span class="chip">SignalR</span>
+                            <span class="chip">FCM</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Maps</h3>
+                        <div class="skill-chips">
+                            <span class="chip">Google Maps</span>
+                            <span class="chip">OpenStreetMap</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Networking</h3>
+                        <div class="skill-chips">
+                            <span class="chip">REST APIs</span>
+                            <span class="chip">HTTP</span>
+                            <span class="chip">Dio</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Payments</h3>
+                        <div class="skill-chips">
+                            <span class="chip">Moyasar</span>
+                            <span class="chip">Apple Pay</span>
+                            <span class="chip">Credit/Debit Cards</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Tools</h3>
+                        <div class="skill-chips">
+                            <span class="chip">Git</span>
+                            <span class="chip">CI/CD</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Publishing</h3>
+                        <div class="skill-chips">
+                            <span class="chip">Google Play</span>
+                            <span class="chip">App Store</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience">
+            <div class="container">
+                <h2>Professional Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Flutter Developer</h3>
+                            <h4>ELocalize <span class="type">Onsite</span></h4>
+                            <p class="location">Nasr City, Cairo</p>
+                            <p class="duration">Aug 2024 - Present</p>
+                            <ul>
+                                <li>Refactored legacy Flutter codebases improving performance by 25%</li>
+                                <li>Reduced load time by 1.8 seconds on average</li>
+                                <li>Built a Flutter application from scratch with full business requirements coverage</li>
+                                <li>Reduced post-QA bugs by 40%</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Flutter Developer</h3>
+                            <h4>Wareef <span class="type">Freelance</span></h4>
+                            <p class="duration">Jun 2025 - Sep 2025</p>
+                            <ul>
+                                <li>Built and launched a real estate mobile app</li>
+                                <li>Achieved 99.9% crash-free sessions</li>
+                                <li>Collaborated with backend and design teams</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Flutter Developer</h3>
+                            <h4>Smart Matrix <span class="type">Freelance</span></h4>
+                            <p class="duration">Nov 2024 - Mar 2025</p>
+                            <ul>
+                                <li>Developed responsive Flutter apps</li>
+                                <li>Followed clean architecture principles</li>
+                                <li>Collaborated with cross-functional teams</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Flutter Developer</h3>
+                            <h4>Intishar <span class="type">Freelance</span></h4>
+                            <p class="duration">Jul 2024 - Sep 2024</p>
+                            <ul>
+                                <li>Built cross-platform apps</li>
+                                <li>Optimized performance and deployment</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>Featured Projects</h2>
+                <div class="featured-projects">
+                    <div class="featured-card">
+                        <div class="project-image">
+                            <img src="assets/taraf_cover.png" alt="Taraf" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-tags">
+                                    <span class="tag published">Published</span>
+                                    <span class="tag realtime">Real-time</span>
+                                    <span class="tag payments">Payments</span>
+                                    <span class="tag production">Production</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Taraf (Wareef)</h3>
+                            <p>Smart real estate management application with unit management, service requests, order creation, secure payments, real-time chat and notifications, role-based authentication.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Cubit</span>
+                                <span>GoRouter</span>
+                                <span>Clean Architecture</span>
+                                <span>Pusher</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://play.google.com/store/apps/details?id=com.wareef.taraf" class="btn btn-small btn-outline" target="_blank">Google Play</a>
+                                <a href="https://apps.apple.com/app/id6748141662" class="btn btn-small btn-outline" target="_blank">App Store</a>
+                                <a href="https://github.com/AhmedGSonbol/Taraf_Description/blob/main/README.md" class="btn btn-small btn-outline" target="_blank">Screenshots</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="featured-card">
+                        <div class="project-image">
+                            <img src="assets/ceoss_cover.jpg" alt="CEOSS" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-tags">
+                                    <span class="tag realtime">Real-time</span>
+                                    <span class="tag tracking">Tracking</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>CEOSS (ELocalize)</h3>
+                            <p>Driver transportation request management app with request selection, kilometer photo capture, real-time location tracking.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Cubit</span>
+                                <span>Clean Architecture</span>
+                                <span>SignalR</span>
+                                <span>OpenStreetMap</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://github.com/AhmedGSonbol/CEOSS_Description/blob/main/README.md" class="btn btn-small btn-outline" target="_blank">Screenshots</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="featured-card">
+                        <div class="project-image">
+                            <img src="assets/pt_express_cover.jpg" alt="PT-Express" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-tags">
+                                    <span class="tag realtime">Real-time</span>
+                                    <span class="tag logistics">Logistics</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>PT-Express (Smart Matrix)</h3>
+                            <p>Delivery system with multiple roles, real-time notifications, barcode verification.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Cubit</span>
+                                <span>Socket.IO</span>
+                                <span>GoRouter</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://github.com/AhmedGSonbol/PT-Express_Description/blob/main/README.md" class="btn btn-small btn-outline" target="_blank">Screenshots</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2>All Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/tawazaf_cover.jpg" alt="Tawazaf" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-tags">
+                                    <span class="tag realtime">Real-time</span>
+                                    <span class="tag platform">Platform</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Tawazaf (Smart Matrix)</h3>
+                            <p>Professional networking platform with profiles, CV uploads, video uploads, job browsing, real-time chat, subscriptions.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Cubit</span>
+                                <span>Socket.IO</span>
+                                <span>Clean Architecture</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://github.com/AhmedGSonbol/Tawazaf_App_Description/blob/main/README.md" class="btn btn-small btn-outline" target="_blank">Screenshots</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/beehive_cover.webp" alt="Beehive" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-tags">
+                                    <span class="tag published">Published</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Beehive (ELocalize)</h3>
+                            <p>Education management platform with real-time notifications, performance optimization.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://play.google.com/store/apps/details?id=com.ewebbers.app.beehive" class="btn btn-small btn-outline" target="_blank">Google Play</a>
+                                <a href="https://apps.apple.com/eg/app/beehive-education/id1583322473" class="btn btn-small btn-outline" target="_blank">App Store</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/maharati_cover.webp" alt="Maharati" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-tags">
+                                    <span class="tag published">Published</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Maharati (ELocalize)</h3>
+                            <p>Opportunities platform for youth and migrants, converted from web to mobile, user-friendly UI.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Cubit</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://play.google.com/store/apps/details?id=com.ewebbers.app.mharati" class="btn btn-small btn-outline" target="_blank">Google Play</a>
+                                <a href="https://apps.apple.com/us/app/maharati/id1583425168" class="btn btn-small btn-outline" target="_blank">App Store</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/intishar_store_cover.webp" alt="Intishar Store" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-tags">
+                                    <span class="tag ecommerce">E-commerce</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Intishar Store (Intishar)</h3>
+                            <p>E-commerce mobile application with categories, filters, recommendations, payments, wishlist, order tracking.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Bloc</span>
+                                <span>API</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://drive.google.com/drive/folders/1Xw2DZy2CzpAk8SsKNkcCPocwCkauSrC9?usp=sharing" class="btn btn-small btn-outline" target="_blank">Video Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/autisociety_cover.webp" alt="AutiSociety" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-tags">
+                                    <span class="tag ai">AI</span>
+                                    <span class="tag health">Health</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>AutiSociety (Graduation Project)</h3>
+                            <p>Health monitoring platform for ASD with AI diagnosis, chat system, multi-language support.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Bloc</span>
+                                <span>Socket.IO</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://github.com/AhmedGSonbol/Autism_App" class="btn btn-small btn-outline" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/social_app_cover.jpg" alt="Social App" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-tags">
+                                    <span class="tag social">Social</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Social App</h3>
+                            <p>Social networking app like Facebook with posts, likes, comments, chat, notifications.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Bloc</span>
+                                <span>Firebase</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://github.com/AhmedGSonbol/Social_App" class="btn btn-small btn-outline" target="_blank">GitHub</a>
+                                <a href="https://github.com/AhmedGSonbol/Social_App/blob/master/README.md" class="btn btn-small btn-outline" target="_blank">Screenshots</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/salla_app_cover.jpg" alt="Salla App" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-tags">
+                                    <span class="tag ecommerce">E-commerce</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Salla App</h3>
+                            <p>E-commerce app like Amazon with cart, favorites, search, dark mode, multi-language.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Cubit</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://github.com/AhmedGSonbol/Shop_App" class="btn btn-small btn-outline" target="_blank">GitHub</a>
+                                <a href="https://github.com/AhmedGSonbol/Shop_App/blob/master/README.md" class="btn btn-small btn-outline" target="_blank">Screenshots</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="education">
+            <div class="container">
+                <h2>Education</h2>
+                <div class="education-card">
+                    <h3>Damanhour University</h3>
+                    <p>Faculty of Computer and Information Technology</p>
+                    <p>Information Systems</p>
+                    <p>2020 - 2024</p>
+                    <p><strong>GPA:</strong> 3.59 / 4.0</p>
+                    <p><strong>Rank:</strong> 1st Place</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="languages" class="languages">
+            <div class="container">
+                <h2>Languages</h2>
+                <div class="languages-list">
+                    <div class="language-item">
+                        <span class="language-name">Arabic</span>
+                        <span class="language-level">Native</span>
+                    </div>
+                    <div class="language-item">
+                        <span class="language-name">English</span>
+                        <span class="language-level">Conversational</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <div class="contact-content">
+                    <p>I'm always open to discussing new opportunities, interesting projects, or just having a chat about Flutter development. Feel free to reach out!</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>ahmedsonbl9@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span>+201064410263</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>Cairo, Egypt</span>
+                        </div>
+                    </div>
+                    <div class="contact-links">
+                        <a href="https://www.linkedin.com/in/ahmed-gehad-sonbol" class="contact-link" target="_blank">LinkedIn</a>
+                        <a href="https://github.com/AhmedGSonbol" class="contact-link" target="_blank">GitHub</a>
+                        <a href="https://wa.me/201064410263" class="contact-link" target="_blank">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Ahmed Gehad Sonbol. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
